@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+python-worker/.venv/
+python-worker/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Next.js & Build Outputs
+.next/
+out/
+dist/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Test & Coverage Reports
+coverage/
+.nyc_output/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Secrets & Environment Variables (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+secrets.json
+*credentials*.json
+*token*.json
+
+# Local User Data, Databases & Media (NEVER COMMIT)
+data/
+media/
+uploads/
+exports/
+proxies/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
